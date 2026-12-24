@@ -16,3 +16,14 @@ Model comparisons:
 | OOA time-stratified DEC+J | 0.002288048 | ~0 | 0.01498737 | – | -373.875 | 3 | 753.75 |
 | OOI time-stratified DEC | 0.002565493 | ~0 | – | – | -356.4926 | 2 | 716.9852 |
 
+The DEC+J+X model received the strongest support based on AIC. The ancestral range reconstruction generated under this model is provided in the attached pdf
+
+50 biogeographic stochastic maps (BSM) were generated. The table below presents the mean number of anagenetic and cladogenetic events.
+| Event | Mean | SD | Events (%) |
+|---|---:|---:|---:|
+| Founder (j) | 22.60 | 3.344200 | 4.78 |
+| Subset (s) | 23.96 | 4.562312 | 5.06 |
+| Sympatry (y) | 383.54 | 3.308678 | 81.06 |
+| Vicariance (v) | 10.90 | 2.434866 | 2.30 |
+| Range expansion (d) | 32.18 | 2.396341 | 6.80 |
+| Range contraction (e) | 0.00 | 0.000000 | 0.00 |
