@@ -1,4 +1,4 @@
-Ancestral geographic ranges were reconstructed using the Dispersal–Extinction–Cladogenesis (DEC) model implemented in BioGeoBEARS.
+Ancestral geographic ranges were reconstructed using the Dispersal–Extinction–Cladogenesis (DEC) model implemented in BioGeoBEARS. (maximum areas allowed = 3)
 DEC model configurations:
 Non-stratified DEC and DEC+J models
 Time stratified DEC+X, DEC+J+X models
@@ -18,6 +18,7 @@ Model comparisons:
 
 The DEC+J+X model received the strongest support based on AIC. The ancestral range reconstruction generated under this model is provided in the attached pdf
 
+
 50 biogeographic stochastic maps (BSM) were generated. The table below presents the mean number of anagenetic and cladogenetic events.
 | Event | Mean | SD | Events (%) |
 |---|---:|---:|---:|
@@ -29,6 +30,8 @@ The DEC+J+X model received the strongest support based on AIC. The ancestral ran
 | Range contraction (e) | 0.00 | 0.000000 | 0.00 |
 
 
+BSM was used to extract dispersal events and their directions from their anagenetic histories. Only events originating from single-area ranges were considered to ensure unambiguous assignment of source regions.
+The table below shows the average number (percentage) and directionality of dispersal events.
 | From \ To | Africa (Af) | Western Ghats + Sri Lanka (WG+SL) | Indian subcontinent (I) | Southeast Asia (SE) |
 |---|---:|---:|---:|---:|
 | Africa (Af) | 0 (0%) | 0.52 (2%) | 0.02 (0.1%) | 0.60 (2.3%) |
