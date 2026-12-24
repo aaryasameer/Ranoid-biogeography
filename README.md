@@ -27,3 +27,11 @@ The DEC+J+X model received the strongest support based on AIC. The ancestral ran
 | Vicariance (v) | 10.90 | 2.434866 | 2.30 |
 | Range expansion (d) | 32.18 | 2.396341 | 6.80 |
 | Range contraction (e) | 0.00 | 0.000000 | 0.00 |
+
+
+| From \ To | Africa (Af) | Western Ghats + Sri Lanka (WG+SL) | Indian subcontinent (I) | Southeast Asia (SE) |
+|---|---:|---:|---:|---:|
+| Africa (Af) | 0 (0%) | 0.52 (2%) | 0.02 (0.1%) | 0.60 (2.3%) |
+| Western Ghats + Sri Lanka (WG+SL) | 0.62 (2.4%) | 0 (0%) | 9.26 (35.6%) | 2.18 (8.4%) |
+| Indian subcontinent (I) | 0 (0%) | 2.52 (9.7%) | 0 (0%) | 1.52 (5.8%) |
+| Southeast Asia (SE) | 0.14 (0.5%) | 4.12 (15.8%) | 4.54 (17.4%) | 0 (0%) |
