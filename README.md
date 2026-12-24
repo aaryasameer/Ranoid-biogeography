@@ -47,6 +47,8 @@ I further looked closer into the dispersal dynamics between the Indian subcontin
 
 
 Founder-event dispersal between non-adjacent biogeographic areas
+I examined the timing and directionality of founder events between non-adjacent biogeographic regions. The aim was to explore potential transoceanic dispersal and the use of land bridges by amphibians, considering changes in geographical connectivity through time.
+The Palearctic was not included as a separate biogeographic area. Therefore, dispersal through the Palearctic cannot be ruled out.
 | Dispersal direction | Mean event age (Mya) |
 |---|---:|
 | India to Southeast Asia | 96.1 |
