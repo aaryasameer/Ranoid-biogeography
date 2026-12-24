@@ -40,4 +40,4 @@ The table below shows the average number (percentage) and directionality of disp
 | Southeast Asia (SE) | 0.14 (0.5%) | 4.12 (15.8%) | 4.54 (17.4%) | 0 (0%) |
 
 The bar plot further illustrates the distribution of dispersal events across the four biogeographic areas
-<img width="861" height="538" alt="image" src="https://github.com/user-attachments/assets/5d725fc1-5a1a-45f5-838e-2d77e5dbf503" />
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/5d725fc1-5a1a-45f5-838e-2d77e5dbf503" />
