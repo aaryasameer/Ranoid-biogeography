@@ -4,6 +4,8 @@ Non-stratified DEC and DEC+J models
 Time stratified DEC+X, DEC+J+X models
 Manual dispersal multiplier matrices depicting Out-of-Africa (OOA) and Out-of-India (OOI) scenarios
 
+Model comparisons:
+
 | Model | d | e | j | x | lnL | k | AIC |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Non-stratified DEC | 0.002195544 | ~0 | – | – | -336.8132 | 2 | 677.6264 |
