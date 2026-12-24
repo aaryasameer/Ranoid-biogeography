@@ -44,3 +44,14 @@ The bar plot further illustrates the distribution of dispersal events across the
 
 I further looked closer into the dispersal dynamics between the Indian subcontinent (i.e, mainland India, western ghats and Sri Lanka) and Southeast Asia through time
 <img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/6f7167c7-70ba-414b-bb0f-00004f9ae7b1" />
+
+
+Founder-event dispersal between non-adjacent biogeographic areas
+| Dispersal direction | Mean event age (Mya) |
+|---|---:|
+| India to Southeast Asia | 96.1 |
+| Southeast Asia to India | 81.6 |
+| Africa to India | 30.3 |
+| India to Africa | 39.7 |
+| Africa to Southeast Asia | 25.1 |
+| Southeast Asia to Africa | 67.1 |
