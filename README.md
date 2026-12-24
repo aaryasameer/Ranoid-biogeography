@@ -30,7 +30,6 @@ The DEC+J+X model received the strongest support based on AIC. The ancestral ran
 | Range contraction (e) | 0.00 | 0.000000 | 0.00 |
 
 
-
 BSM was used to extract dispersal events and their directions from their anagenetic histories. Only events originating from single-area ranges were considered to ensure unambiguous assignment of source regions.
 The table below shows the average number (percentage) and directionality of dispersal events.
 | From \ To | Africa (Af) | Western Ghats + Sri Lanka (WG+SL) | Indian subcontinent (I) | Southeast Asia (SE) |
@@ -39,3 +38,6 @@ The table below shows the average number (percentage) and directionality of disp
 | Western Ghats + Sri Lanka (WG+SL) | 0.62 (2.4%) | 0 (0%) | 9.26 (35.6%) | 2.18 (8.4%) |
 | Indian subcontinent (I) | 0 (0%) | 2.52 (9.7%) | 0 (0%) | 1.52 (5.8%) |
 | Southeast Asia (SE) | 0.14 (0.5%) | 4.12 (15.8%) | 4.54 (17.4%) | 0 (0%) |
+
+The bar plot further illustrates the distribution of dispersal events across the four biogeographic areas
+<img width="861" height="538" alt="image" src="https://github.com/user-attachments/assets/5d725fc1-5a1a-45f5-838e-2d77e5dbf503" />
