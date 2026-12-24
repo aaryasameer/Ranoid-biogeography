@@ -41,3 +41,6 @@ The table below shows the average number (percentage) and directionality of disp
 
 The bar plot further illustrates the distribution of dispersal events across the four biogeographic areas
 <img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/5d725fc1-5a1a-45f5-838e-2d77e5dbf503" />
+
+I particularly looked closer into the dispersal dynamics between the Indian subcontinent (i.e, mainland India, western ghats and Sri Lanka) and Southeast Asia through time
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/6f7167c7-70ba-414b-bb0f-00004f9ae7b1" />
