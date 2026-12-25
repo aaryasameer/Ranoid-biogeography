@@ -56,3 +56,7 @@ The Palearctic was not included as a separate biogeographic area. Therefore, dis
 | India to Africa | 39.7 |
 | Africa to Southeast Asia | 25.1 |
 | Southeast Asia to Africa | 67.1 |
+
+
+Number of lineages occupying each biogeographic area through time. Reconstructed using stochastic maps
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/1e829e6a-ae61-421b-ae73-a0bedd8aa7a1" />
