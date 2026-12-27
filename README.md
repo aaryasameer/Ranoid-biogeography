@@ -1,4 +1,4 @@
-Ancestral geographic ranges were reconstructed using the Dispersal–Extinction–Cladogenesis (DEC) model implemented in BioGeoBEARS. (maximum areas allowed = 3)
+Ancestral geographic ranges were reconstructed using the Dispersal-Extinction-Cladogenesis (DEC) model implemented in BioGeoBEARS. (maximum areas allowed = 3)
 DEC model configurations:
 Non-stratified DEC and DEC+J models
 Time stratified DEC+X, DEC+J+X models
