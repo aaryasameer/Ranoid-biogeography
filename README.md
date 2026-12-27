@@ -60,3 +60,15 @@ The Palearctic was not included as a separate biogeographic area. Therefore, dis
 
 Number of lineages occupying each biogeographic area through time. Reconstructed using stochastic maps
 <img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/1e829e6a-ae61-421b-ae73-a0bedd8aa7a1" />
+
+
+Dispersal and diversification through time in the Indian subcontinent region (mainland India, Western ghats + Sri Lanka)
+
+In situ diversification:
+In situ cladogenetic events were identified when the ancestral range and both daughter ranges retained the same biogeographic region. These basically represent within-region (sympatric) events.
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/b078a678-691e-4b3b-8e35-65b7a88a64cc" />
+
+Dispersal through time:
+Anagenetic dispersal events involving the WG+SL and Indian subcontinent regions were extracted from the BSMs and summarised across 10-million-year intervals. Events include dispersals both into or out of that region
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/e874a8dd-caa9-4d4e-b7cf-8efdcf24cef8" />
+
