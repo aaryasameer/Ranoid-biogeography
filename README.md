@@ -15,6 +15,7 @@ Model comparisons:
 | OOA time-stratified DEC | 0.00325052 | ~0 | – | – | -384.6396 | 2 | 773.2792 |
 | OOA time-stratified DEC+J | 0.002288048 | ~0 | 0.01498737 | – | -373.875 | 3 | 753.75 |
 | OOI time-stratified DEC | 0.002565493 | ~0 | – | – | -356.4926 | 2 | 716.9852 |
+| OOI time-stratified DEC+J | 0.002095503 | ~0 | 0.00601362 | – | -351.5546 | 3 | 709.1092 |
 
 The DEC+J+X model received the strongest support based on AIC. The ancestral range reconstruction generated under this model is provided in the attached pdf
 
